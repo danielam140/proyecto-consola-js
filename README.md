@@ -1,71 +1,25 @@
-Perfecto 👌
-Te lo dejo más natural, más humano, más estudiante real, sin tono técnico artificial y sin parecer plantilla.
-
-Puedes reemplazar completo tu `README.md` por esto:
-
----
-
 # Aplicación de consola en JavaScript
 
-Este proyecto corresponde al módulo de Fundamentos de Programación en JavaScript.
-Se trata de una aplicación simple que funciona en la consola del navegador y permite realizar operaciones matemáticas básicas a través de un menú interactivo.
+Este proyecto fue desarrollado para el módulo de Fundamentos de Programación en JavaScript. Consiste en una aplicación simple que se ejecuta en la consola del navegador y permite realizar operaciones matemáticas básicas mediante un menú interactivo.
 
-La idea fue aplicar los conceptos vistos en clases, como funciones, estructuras condicionales, ciclos, arreglos y objetos.
-
----
+La idea fue poner en práctica los contenidos vistos en clases, como funciones, condicionales, ciclos, arreglos y objetos.
 
 ## Funcionalidades
 
-* Menú interactivo usando `prompt()`.
-* Operaciones disponibles:
-
-  * Suma
-  * Resta
-  * Multiplicación
-  * División
-* Validación de datos ingresados (si no es número, lo vuelve a pedir).
-* Manejo de división por cero.
-* Registro de operaciones en un historial.
-* Visualización del historial en consola.
-
----
+* Menú interactivo con `prompt()`.
+* Suma, resta, multiplicación y división.
+* Validación de datos ingresados.
+* Control de división por cero.
+* Historial de operaciones mostrado en consola.
 
 ## Conceptos aplicados
 
-En este proyecto se trabajó con:
+En el desarrollo se utilizaron funciones para organizar el código, un `switch` para manejar el menú, un ciclo `while` para mantener la aplicación activa y un arreglo de objetos para guardar el historial.
 
-* Funciones para separar la lógica de cada operación.
-* Estructura `switch` para controlar el menú.
-* Bucle `while` para mantener la aplicación activa hasta que el usuario decida salir.
-* Arreglo para almacenar el historial.
-* Objetos para guardar cada operación realizada.
-* Validaciones básicas para evitar errores.
+## Cómo ejecutar
 
----
-
-## Cómo ejecutar el proyecto
-
-1. Abrir el archivo `index.html` en Google Chrome.
-2. Abrir las herramientas del desarrollador (DevTools).
-
-   * En Mac: `Option + Command + I`
+1. Abrir `index.html` en Google Chrome.
+2. Abrir DevTools.
 3. Ir a la pestaña **Console**.
-4. La aplicación comenzará automáticamente mostrando el menú.
+4. Seguir las instrucciones que aparecen en pantalla.
 
----
-
-## Estructura del proyecto
-
-* `index.html`: archivo mínimo para cargar el script.
-* `index.js`: contiene toda la lógica de la aplicación.
-* `capturas/`: carpeta con imágenes de la aplicación funcionando.
-
----
-
-## Observación final
-
-El proyecto fue desarrollado de forma simple y clara, priorizando que el código sea entendible y que cumpla con los requisitos solicitados en el módulo.
-
----
-
-Si quieres, puedo hacerlo un poquito más corto (más directo) o un poquito más reflexivo (más tipo análisis personal para subir nota).
