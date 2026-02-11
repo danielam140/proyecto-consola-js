@@ -28,7 +28,7 @@ function iniciar() {
     );
 
     if (op === null || op === "6") {
-      console.log("Listo, chao.");
+      console.log("Listo");
       break;
     }
 
